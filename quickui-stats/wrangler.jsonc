@@ -1,0 +1,9 @@
+{
+    "name": "quickui-stats",
+    "main": "worker.mjs",
+    "compatibility_date": "2026-12-14",
+    "assets": { "directory": "./public", "binding": "ASSETS" },
+    "triggers": { "crons": ["0 3 * * *"] },
+    "d1_databases": [{ "binding": "DB", "database_name": "quickui-stats", "database_id": "00000000-0000-0000-0000-000000000000" }],
+    "ratelimits": [{ "name": "EVENT_LIMIT", "namespace_id": "1001", "simple": { "limit": 120, "period": 60 } }]
+}
