@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101017">
+  <title>Statistiques QuickUi+</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/dashboard.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="product">QuickUi<span>+</span></p>
+      <h1>Statistiques d’utilisation</h1>
+    </header>
+    <dl>
+      <div class="card active">
+        <dt>Actives maintenant</dt>
+        <dd id="active">—</dd>
+        <dd class="detail">Installations avec le panneau ouvert</dd>
+      </div>
+      <div class="card">
+        <dt>Ouvertures aujourd’hui</dt>
+        <dd id="today">—</dd>
+      </div>
+      <div class="card">
+        <dt>Ouvertures ce mois-ci</dt>
+        <dd id="month">—</dd>
+      </div>
+    </dl>
+    <p id="status" role="status">Chargement des statistiques…</p>
+  </main>
+</body>
+</html>
