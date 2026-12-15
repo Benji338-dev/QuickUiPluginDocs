@@ -1,6 +1,6 @@
 const status = document.getElementById('status');
-const number = new Intl.NumberFormat('fr-FR');
-const clock = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', timeStyle: 'medium' });
+const number = new Intl.NumberFormat('en');
+const clock = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Paris', timeStyle: 'medium' });
 let lastUpdate;
 
 async function refresh() {
@@ -12,11 +12,11 @@ async function refresh() {
             document.getElementById(key).textContent = number.format(stats[key]);
         }
         lastUpdate = clock.format(new Date(stats.updatedAt));
-        status.textContent = `Actualisé à ${lastUpdate} · heure de Paris`;
+        status.textContent = `Updated at ${lastUpdate} · Paris time`;
     } catch {
         status.textContent = lastUpdate
-            ? `Connexion interrompue · dernière mise à jour à ${lastUpdate}, heure de Paris`
-            : 'Statistiques momentanément indisponibles.';
+            ? `Connection interrupted · Last updated at ${lastUpdate}, Paris time`
+            : 'Statistics are temporarily unavailable.';
     } finally {
         setTimeout(refresh, 10_000);
     }
